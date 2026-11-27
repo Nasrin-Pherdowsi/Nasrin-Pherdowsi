@@ -80,7 +80,7 @@
 # 🌸 GitHub Stats:
 <p align="center">
   <a href="https://github.com/Nasrin-Pherdowsi">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Nasrin-Pherdowsi&bg_color=FFB8D3&area=true&area_color=FF6EA5&line=75002D&point=75002D&color=75002D&title_color=75002D&border_color=FF6EA5" alt="Nasrin's Contribution Graph" width="100%" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Nasrin-Pherdowsi&bg_color=FABED6&area=true&area_color=F52779&line=75002D&point=75002D&color=75002D&title_color=75002D&border_color=FF6EA5" alt="Nasrin's Contribution Graph" width="100%" />
   </a>
 </p>
 
