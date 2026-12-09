@@ -73,7 +73,13 @@
   <img src="https://img.shields.io/badge/HTML5-B0112B?logo=html5&logoColor=FBE0E6" height="28" alt="HTML5" />
   <img src="https://img.shields.io/badge/JavaScript-B0112B?logo=javascript&logoColor=FBE0E6" height="28" alt="JavaScript" />
   <img src="https://custom-icon-badges.demolab.com/badge/CSS3-B0112B?logo=css3&logoColor=FBE0E6" height="28" alt="CSS3" />
-          
+
+
+  <div style="width: 1000px; overflow: hidden; margin: 0 auto;">
+    <img src="https://github-trophies.vercel.app/?username=Nasrin-Pherdowsir&theme=radical&no-frame=true&no-bg=true&margin-w=0&column=8&row=1" 
+         style="width: 1000px; margin-left: 0;" 
+         alt="Trophies" />
+  </div>         
 </p>
 
 
