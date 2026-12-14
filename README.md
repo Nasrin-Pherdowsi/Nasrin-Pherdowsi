@@ -73,7 +73,10 @@
   <img src="https://img.shields.io/badge/HTML5-B0112B?logo=html5&logoColor=FBE0E6" height="28" alt="HTML5" />
   <img src="https://img.shields.io/badge/JavaScript-B0112B?logo=javascript&logoColor=FBE0E6" height="28" alt="JavaScript" />
   <img src="https://custom-icon-badges.demolab.com/badge/CSS3-B0112B?logo=css3&logoColor=FBE0E6" height="28" alt="CSS3" />
-          
+
+
+  [![Trophies](https://github-trophy-jagratadeb.vercel.app/?username=Nasrin-Pherdowsi&theme=radical&no-frame=true&no-bg=true&margin-w=1&column=8&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+  
 </p>
 
 
