@@ -1,5 +1,7 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Nasrin Pherdowsi. Turning data into insights and ideas into impact. Data Analyst · Building DataPilot · Quantitative Finance. A cherry blossom branch sways while petals fall.">
+
+<p align="center">
+  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Nasrin Pherdowsi. Turning data into insights and ideas into impact. Data Analyst · Building DataPilot · Quantitative Finance. A cherry blossom branch sways while petals fall.">
   <title>Nasrin Pherdowsi | Turning data into insights and ideas into impact. | Data Analyst · Building DataPilot · Quantitative Finance | Animated Cherry Blossoms</title>
   <style>
     text{font-kerning:normal}
@@ -167,8 +169,6 @@
     <g transform="translate(177 262) scale(0.84)"><g class="f p24"><path d="M0-7L-2.5-10C-8-8-8 2 0 10C8 2 8-8 2.5-10Z" fill="#F58BAE"/></g></g>
   </g>
 </svg>
-
-<p align="center">
   <img src="./sakura_banner_nasrin.gif" width="100%" alt="Sakura banner" style="border-radius: 20px;" />
 </p>
 
