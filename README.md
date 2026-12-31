@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="./sakura_banner__Nasrin.svg" width="100%" alt="Animated cherry blossom banner" style="border-radius: 10px;" />
+  <img src="assets/sakura_banner__Nasrin.svg" width="100%" alt="Animated cherry blossom banner" style="border-radius: 10px;" />
 </p>
 
 <p align="center">
