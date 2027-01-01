@@ -17,7 +17,7 @@
         font-size="13" fill="#9C3153">Commits</text>
 
       <text x="38" y="132"
-        font-size="28" font-weight="bold" fill="#75002D">17</text>
+        font-size="28" font-weight="bold" fill="#75002D">19</text>
     
       <rect x="214" y="65" width="170" height="90"
         rx="14" fill="#FFF7FA" stroke="#F2B6C9"/>
@@ -58,7 +58,7 @@
         rx="7" fill="#B0112B"/>
 
       <text x="580" y="218" font-size="12"
-        font-weight="bold" fill="#75002D">17</text>
+        font-weight="bold" fill="#75002D">19</text>
     
       <text x="28" y="249" font-size="12" fill="#75002D">
         Pull requests
@@ -67,7 +67,7 @@
       <rect x="145" y="236" width="420" height="15"
         rx="7" fill="#F8E2EA"/>
 
-      <rect x="145" y="236" width="370.5882352941176" height="15"
+      <rect x="145" y="236" width="331.57894736842104" height="15"
         rx="7" fill="#D65C83"/>
 
       <text x="580" y="249" font-size="12"
